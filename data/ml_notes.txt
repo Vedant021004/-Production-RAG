@@ -1,0 +1,14 @@
+Machine Learning is a subset of Artificial Intelligence.
+
+Supervised Learning uses labelled datasets
+to train machine learning models.
+
+Unsupervised Learning works with unlabelled
+data to discover hidden patterns.
+
+Deep Learning uses artificial neural networks
+with multiple layers.
+
+RAG stands for Retrieval Augmented Generation.
+It retrieves relevant information from external
+knowledge sources before generating an answer.
