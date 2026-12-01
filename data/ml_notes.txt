@@ -1,14 +1,33 @@
-Machine Learning is a subset of Artificial Intelligence.
+Patient Name: Aarav Sharma
 
-Supervised Learning uses labelled datasets
-to train machine learning models.
+Age: 34 years
 
-Unsupervised Learning works with unlabelled
-data to discover hidden patterns.
+Gender: Male
 
-Deep Learning uses artificial neural networks
-with multiple layers.
+Blood Group: O+
 
-RAG stands for Retrieval Augmented Generation.
-It retrieves relevant information from external
-knowledge sources before generating an answer.
+
+
+Chief Complaint:
+
+The patient presented with persistent mild fever, dry cough, and fatigue for the past 4 days.
+
+
+
+Diagnosis:
+
+Acute viral upper respiratory tract infection. No signs of pneumonia detected during chest examination.
+
+
+
+Prescribed Medication:
+
+Paracetamol 500mg twice daily after meals for 3 days.
+
+Warm saline gargles and plenty of oral fluids.
+
+
+
+Follow-up Instructions:
+
+The patient is advised to rest at home and return for a follow-up visit if fever persists beyond 48 hours.
