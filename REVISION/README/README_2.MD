@@ -3,6 +3,7 @@
 A beginner-friendly guide to understanding the `models` module in Qdrant, with Python examples and practical Hybrid RAG implementation.
 
 ---
+---
 
 ## 1. What is `models` in Qdrant?
 

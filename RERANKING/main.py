@@ -37,10 +37,11 @@ vector_store = Chroma.from_documents(
 
 # ==========================================
 # 4. RERANKER FUNCTION
-# ==========================================
+
 
 def re_ranke_docs(documents, query, top_k=2):
-    result = voyage_reranker.rerank(
+    result = voyage_reranker.rerank
+    (
         query=query,
         documents=[d.page_content for d in documents],
         model="rerank-3",
