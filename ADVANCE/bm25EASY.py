@@ -1,6 +1,6 @@
 from rank_bm25 import BM25Okapi
 
-#Create Documents:
+#Create Documents:...
 Documents=[
     "Apple is red in colour.",
     "Banana is yellow in colour.",
